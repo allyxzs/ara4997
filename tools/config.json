@@ -1,0 +1,33 @@
+{
+ "n": 4997,
+ "name": "Accessible Design Chronicler",
+ "function": "accessible design chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#ff9770",
+ "layout": "shelf",
+ "port": 49970,
+ "defaults": [
+  42.0,
+  10.5,
+  3.0,
+  10.0
+ ],
+ "result": [
+  31.5,
+  3.15,
+  40.5,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (accessible details)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"30\" r=\"9\" fill=\"#ff9770\"/><path d=\"M60 44 v26 M34 54 h52 M60 70 l-14 30 M60 70 l16 26\" fill=\"none\" stroke=\"#ff9770\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+}
